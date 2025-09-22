@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu-Heavenly Bakes</title>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <nav>
+            <aside id="nav_one">
+                <h1>Heavenly Bakes</h1>
+            </aside>
+            <aside id="nav_two">
+                <a href="About.html">About</a>
+                <a href="Menu.html">Menu</a>
+                <a href="Contact.html">Contact</a>
+            </aside>
+            <aside id="nav_three">
+                <i class="ri-shopping-cart-fill" id="cart_icon"></i>
+                <p id="cart_quantity">0</p>
+                <p id="cart_price">₹0.00</p>
+            </aside>
+    </nav>
+    <aside id="sidebar">
+        <section id="sidebar_one">
+            <h1>Cart</h1>
+            <p id="close_sidebar">X</p>
+            
+        </section>
+        <hr>
+        <section id="sidebar_items"></section>
+       
+    </aside>
+    <section id="Menu_filter">
+        <h1>Our Menu</h1>
+        <div id="filter_btns">
+            <button class="active" onclick="filterItems('all')">All</button>
+            <button onclick="filterItems('bread')">Breads</button>
+            <button onclick="filterItems('cake')">Cakes</button>
+            <button onclick="filterItems('croissants')">Croissants</button>
+            <button onclick="filterItems('fruitTart')">Fruit Tart</button>
+        </div>
+    </section>
+    <section id="menu_items">
+        <div class="card bread">
+            <article class="card_one">
+                <aside class="card_img">
+                    <img src="./assets/bread1.jpg" alt="bread1">
+                </aside>
+                <aside class="card_info">
+                    <h2>Brown Bread</h2>
+                    <p>₹50.00</p>
+                </aside>
+            </article>
+            <article class="card_two">
+                <aside class="card_quantity">
+                    <div class="minus">-</div>
+                    <div class="quantity">0</div>
+                    <div class="plus">+</div>
+                </aside>
+                <aside class="addToCart"><button>Add To Cart</button></aside>
+
+            </article>
+        </div>
+        <div class="card bread">
+            <article class="card_one">
+                <aside class="card_img">
+                    <img src="./assets/assets/bread2.webp" alt="bread1">
+                </aside>
+                <aside class="card_info">
+                    <h2>Soft Sandwich Bread</h2>
+                    <p>₹80.00</p>
+                </aside>
+            </article>
+            <article class="card_two">
+                <aside class="card_quantity">
+                    <div class="minus">-</div>
+                    <div class="quantity">0</div>
+                    <div class="plus">+</div>
+                </aside>
+               <aside class="addToCart"><button>Add To Cart</button></aside>
+
+            </article>
+        </div>
+        <div class="card bread">
+            <article class="card_one">
+                <aside class="card_img">
+                    <img src="./assets/assets/bread3.jpg" alt="bread1">
+                </aside>
+                <aside class="card_info">
+                    <h2>Veg Puff</h2>
+                    <p>₹50.00</p>
+                </aside>
+            </article>
+            <article class="card_two">
+                <aside class="card_quantity">
+                    <div class="minus">-</div>
+                    <div class="quantity">0</div>
+                    <div class="plus">+</div>
+                </aside>
+                <aside class="addToCart"><button>Add To Cart</button></aside>
+
+            </article>
+        </div>
+        <div class="card bread">
+            <article class="card_one">
+                <aside class="card_img">
+                    <img src="./assets/assets/bread4.png" alt="bread1">
+                </aside>
+                <aside class="card_info">
+                    <h2>Egg Puff</h2>
+                    <p>₹50.00</p>
+                </aside>
+            </article>
+            <article class="card_two">
+                <aside class="card_quantity">
+                    <div class="minus">-</div>
+                    <div class="quantity">0</div>
+                    <div class="plus">+</div>
+                </aside>
+                <aside class="addToCart"><button>Add To Cart</button></aside>
+
+            </article>
+        </div>
+        <div class="card cake">
+            <article class="card_one">
+                <aside class="card_img">
+                    <img src="./assets/assets/cake1.jpg" alt="bread1">
+                </aside>
+                <aside class="card_info">
+                    <h2>Chocolate Cake</h2>
+                    <p>₹40.00</p>
+                </aside>
+            </article>
+            <article class="card_two">
+                <aside class="card_quantity">
+                    <div class="minus">-</div>
+                    <div class="quantity">0</div>
+                    <div class="plus">+</div>
+                </aside>
+                <aside class="addToCart"><button>Add To Cart</button></aside>
+
+            </article>
+        </div>
+        <div class="card cake">
+            <article class="card_one">
+                <aside class="card_img">
+                    <img src="./assets/assets/cake2.webp" alt="bread1">
+                </aside>
+                <aside class="card_info">
+                    <h2>Red Velvet</h2>
+                    <p>₹60.00</p>
+                </aside>
+            </article>
+            <article class="card_two">
+                <aside class="card_quantity">
+                    <div class="minus">-</div>
+                    <div class="quantity">0</div>
+                    <div class="plus">+</div>
+                </aside>
+                <aside class="addToCart"><button>Add To Cart</button></aside>
+
+            </article>
+        </div>
+        <div class="card cake">
+            <article class="card_one">
+                <aside class="card_img">
+                    <img src="./assets/assets/cake3.jpg" alt="bread1">
+                </aside>
+                <aside class="card_info">
+                    <h2>Rasmalai Cake</h2>
+                    <p>₹30.00</p>
+                </aside>
+            </article>
+            <article class="card_two">
+                <aside class="card_quantity">
+                    <div class="minus">-</div>
+                    <div class="quantity">0</div>
+                    <div class="plus">+</div>
+                </aside>
+                <aside class="addToCart"><button>Add To Cart</button></aside>
+
+            </article>
+        </div>
+        <div class="card cake">
+            <article class="card_one">
+                <aside class="card_img">
+                    <img src="./assets/assets/cake4.jpeg" alt="bread1">
+                </aside>
+                <aside class="card_info">
+                    <h2>Honey Cake</h2>
+                    <p>₹90.00</p>
+                </aside>
+            </article>
+            <article class="card_two">
+                <aside class="card_quantity">
+                    <div class="minus">-</div>
+                    <div class="quantity">0</div>
+                    <div class="plus">+</div>
+                </aside>
+                <aside class="addToCart"><button>Add To Cart</button></aside>
+
+            </article>
+        </div>
+        <div class="card croissants">
+            <article class="card_one">
+                <aside class="card_img">
+                    <img src="./assets/assets/crossiant1.webp" alt="bread1">
+                </aside>
+                <aside class="card_info">
+                    <h2>Croissants</h2>
+                    <p>₹50.00</p>
+                </aside>
+            </article>
+            <article class="card_two">
+                <aside class="card_quantity">
+                    <div class="minus">-</div>
+                    <div class="quantity">0</div>
+                    <div class="plus">+</div>
+                </aside>
+                <aside class="addToCart"><button>Add To Cart</button></aside>
+
+            </article>
+        </div>
+        <div class="card croissants">
+            <article class="card_one">
+                <aside class="card_img">
+                    <img src="./assets/assets/crossiant2.jpg" alt="bread1">
+                </aside>
+                <aside class="card_info">
+                    <h2>Raspberry Pistachio Rugelach</h2>
+                    <p>₹120.00</p>
+                </aside>
+            </article>
+            <article class="card_two">
+                <aside class="card_quantity">
+                    <div class="minus">-</div>
+                    <div class="quantity">0</div>
+                    <div class="plus">+</div>
+                </aside>
+                <aside class="addToCart"><button>Add To Cart</button></aside>
+
+            </article>
+        </div>
+        <div class="card croissants">
+            <article class="card_one">
+                <aside class="card_img">
+                    <img src="./assets/assets/crossiant3.jpg" alt="bread1">
+                </aside>
+                <aside class="card_info">
+                    <h2>Chocolate-Dipped Croissants</h2>
+                    <p>₹150.00</p>
+                </aside>
+            </article>
+            <article class="card_two">
+                <aside class="card_quantity">
+                    <div class="minus">-</div>
+                    <div class="quantity">0</div>
+                    <div class="plus">+</div>
+                </aside>
+                <aside class="addToCart"><button>Add To Cart</button></aside>
+
+            </article>
+        </div>
+        <div class="card fruitTart">
+            <article class="card_one">
+                <aside class="card_img">
+                    <img src="./assets/assets/fruitTart1.jpg" alt="bread1">
+                </aside>
+                <aside class="card_info">
+                    <h2>Fruit Tart</h2>
+                    <p>₹200.00</p>
+                </aside>
+            </article>
+            <article class="card_two">
+                <aside class="card_quantity">
+                    <div class="minus">-</div>
+                    <div class="quantity">0</div>
+                    <div class="plus">+</div>
+                </aside>
+                <aside class="addToCart"><button>Add To Cart</button></aside>
+
+            </article>
+        </div>
+        <div class="card fruitTart">
+            <article class="card_one">
+                <aside class="card_img">
+                    <img src="./assets/assets/fruitTart2.png" alt="bread1">
+                </aside>
+                <aside class="card_info">
+                    <h2>Fruit Tart</h2>
+                    <p>₹250.00</p>
+                </aside>
+            </article>
+            <article class="card_two">
+                <aside class="card_quantity">
+                    <div class="minus">-</div>
+                    <div class="quantity">0</div>
+                    <div class="plus">+</div>
+                </aside>
+                <aside class="addToCart"><button>Add To Cart</button></aside>
+
+            </article>
+        </div>
+        
+    </section>
+    <section id="success_message">
+         <div class="circle"></div>
+         <h1>✅ Purchase Successful!</h1>
+         <p>Thank you for your order. We’ll process it shortly.</p>
+        <a href="#" onclick="closeSuccess()">Go back</a>
+    </section>
+    <script src="./Menu.js"></script>
+    
+</body>
+</html>
